@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GRE 28-Day Plan</title>
+<meta name="claude:search" content="A 28-day GRE study planner and progress tracker running 13 December to 9 January, ahead of a 10 January exam. Daily checklists for Quant revision in reverse topic order, Verbal and vocabulary, mock tests and review. Tasks can be ticked off, edited, added or moved, and progress is saved in the browser. Similar to a study schedule or habit tracker. Soft aqua, teal and lavender look.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#eaf6f8;--g1:#d9f3f6;--g2:#e8eefa;--g3:#e4defa;--panel:#fff;--ink:#1b2d38;--mute:#51697a;--line:#c5e0e6;--acc:#0b7f8a;--q:#1b8fb8;--v:#7b6bc4;--o:#2a9d8f;--ok:#1f9d7a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a20;--g1:#0b2229;--g2:#101c2b;--g3:#1b1933;--panel:#16262e;--ink:#e4f2f4;--mute:#9db5be;--line:#2a4350;--acc:#5fd0d6;--q:#6cc3ee;--v:#b7a6f2;--o:#5fd3c0;--ok:#5fd6a8}}
+:root[data-theme="dark"]{--bg:#0e1a20;--g1:#0b2229;--g2:#101c2b;--g3:#1b1933;--panel:#16262e;--ink:#e4f2f4;--mute:#9db5be;--line:#2a4350;--acc:#5fd0d6;--q:#6cc3ee;--v:#b7a6f2;--o:#5fd3c0;--ok:#5fd6a8}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg) linear-gradient(160deg,var(--g1) 0%,var(--g2) 55%,var(--g3) 100%) fixed;min-height:100vh;color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:16px}
+h1{font-size:1.5rem;margin:0;color:var(--acc)}
+h2{font-size:1.25rem;margin:0}
+h3{font-size:.95rem;margin:0 0 4px}
+.sub{color:var(--mute);margin:2px 0 12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px;box-shadow:0 2px 10px rgba(40,120,140,.10)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.big{font-size:1.5rem;font-weight:700}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-top:6px}
+.bar b{display:block;height:100%;background:linear-gradient(90deg,var(--q),var(--v));width:0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 10px}
+.chip{flex:0 0 auto;min-width:68px;text-align:center;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);cursor:pointer;font:inherit;font-size:.8rem}
+.chip.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.chip i{display:block;height:4px;background:var(--line);border-radius:2px;margin-top:4px;overflow:hidden}
+.chip i b{display:block;height:100%;background:var(--ok)}
+.chip small{display:block;color:var(--mute)}
+.g{border-left:5px solid var(--line);padding-left:10px;margin:14px 0}
+.g-q{border-color:var(--q)}.g-v{border-color:var(--v)}.g-o{border-color:var(--o)}
+.row{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.row input[type=checkbox]{width:20px;height:20px;margin-top:2px;flex:none}
+.tx{flex:1;outline:none;border-radius:4px;padding:0 4px}
+.tx:focus{background:var(--bg)}
+.dn{text-decoration:line-through;color:var(--mute)}
+button,select,input[type=text],input[type=date]{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 10px;min-height:36px}
+button{cursor:pointer}
+button:hover{border-color:var(--acc)}
+button:focus-visible,input:focus-visible,select:focus-visible,.tx:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.x{border:0;background:none;color:var(--mute);font-size:1.2rem;padding:0 8px;min-height:28px}
+.add{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.add input[type=text]{flex:1;min-width:160px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;justify-content:space-between}
+details p,details li{color:var(--mute);margin:6px 0}
+details summary{cursor:pointer;font-weight:700}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.ver{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.vb{border-radius:20px}.vb.on{background:var(--acc);color:var(--panel);border-color:var(--acc)}
+#cov div{padding:3px 0;color:var(--mute)}#cov .part{color:var(--ink);font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><div><h1>GRE 28-Day Plan</h1><p class="sub" style="margin:0">13 Dec to 9 Jan · exam 10 Jan · target 320 · two versions of every day</p></div>
+<label>Exam date <input type="date" id="exam"></label></div>
+<div class="ver" id="ver"></div>
+<div class="stats">
+<div class="card"><div class="big" id="count"></div><div class="sub" style="margin:0">countdown</div></div>
+<div class="card"><div class="big" id="all"></div><div class="bar"><b id="bar"></b></div><div class="sub" style="margin:4px 0 0">whole plan done</div></div>
+<div class="card"><div class="big" id="today"></div><div class="sub" style="margin:0">today</div></div>
+</div>
+<div class="chips" id="chips"></div>
+<div class="card" id="day"></div>
+<div class="card"><details><summary>Quiz coverage in this plan</summary><div id="cov"></div><p>Bold lines are quizzes that did not fit. They are mostly the Overwhelmed-plan progress and vocab quizzes, which repeat topics you cover elsewhere. Do them after the exam window or on spare time, or tell me and I will re-balance.</p></details></div>
+<div class="card"><details><summary>How this plan works</summary>
+<p>Target 320. Days 1 to 4 revise Data Analysis, Geometry, Algebra with Coordinate Geometry, then Arithmetic. From day 5 each day is mixed practice plus the GregMat 1-month Verbal plan.</p>
+<ul><li>Sources: GregMat quizzes and ETS official material, plus only the Big Book sections that GregMat’s 1-month plan names (they sit in the daily Verbal items). GregMat timed sections train pacing, Mini Exams (20 q, about 35 min) train mixed stamina, and ETS sets give the most accurate difficulty.</li>
+<li>Mocks: PowerPrep 1 on day 7, a GregMat Full Practice Test on day 16, PowerPrep 2 on day 22. Each is followed by a review day.</li>
+<li>Planned hours are estimates from the minutes on each task. Edit any task to match your real speed.</li>
+<li>Error log: cause (concept, trap, careless, timing) and the rule that fixes it. Redo misses after 24 hrs.</li>
+<li>Format check: Issue essay 30 min; Verbal 12 q in 18 min and 15 q in 23 min; Quant 12 q in 21 min and 15 q in 26 min. Confirm on ets.org.</li>
+<li>Switch between Sam’s and Aryan’s version at the top. Each keeps its own ticks and edits, saved in this browser.</li></ul>
+<button id="reset">Reset plan to default</button></details></div>
+</div>
+<script>
+const V=[
+["Watch TC and SE Session 1 (pick one series and stick to it) and do its homework","Read the Vocab Mountain technique and skim the GregMat Vocab List"],
+["Watch TC and SE Session 2 and do its homework","Start the Support/Contrast Logic List"],
+["Watch TC and SE Session 3 and do its homework","Groups 1-3 Vocab Quiz, then Part 2","Review the Support/Contrast list"],
+["Watch TC and SE Session 4 and do its homework","Review the Support/Contrast list"],
+["Watch TC and SE Session 5 and do its homework","Groups 1-5 Sentence Equivalence Quiz #1","Big Book Test 1 Text Completion, then the walkthrough"],
+["Watch TC and SE Session 6 and do its homework","Groups 4-6 Vocab Quiz, then Part 2","Big Book Test 2 Text Completion, then the walkthrough"],
+["Review every PowerPrep 1 verbal miss with the review videos (PP1 is taken in the Quant block)","List your verbal strengths and weaknesses"],
+["Watch TC and SE Session 7 and do its homework","Big Book Test 3 Text Completion, then the walkthrough","Review the Support/Contrast list"],
+["Watch TC and SE Session 8 and its practice session, then the homework","Big Book Test 4 Text Completion, then the walkthrough"],
+["Watch TC and SE Session 9 and do its homework","Groups 7-9 Vocab Quiz","Big Book Test 5 Text Completion, then the walkthrough"],
+["Watch TC and SE Session 10 and do its homework","Groups 6-10 SE Quiz #1","Big Book Test 6 Text Completion, then the walkthrough"],
+["Watch TC and SE Session 11 and do its homework","Groups 6-10 SE Quiz #2","Big Book Test 7 Text Completion, then the walkthrough"],
+["Watch TC and SE Session 12 and do its homework","Groups 10-12 Vocab Quiz","Big Book Test 8 Text Completion, then the walkthrough"],
+["Optional TC boosters: Grammar Strategy, TC Toolkit, Three Blankers, Piece Method","Big Book Test 9 Text Completion, then the walkthrough"],
+["Watch Reading Session 1 and do its homework","Big Book Test 1 RC, Sec 1 pp. 31-33 and Sec 4 pp. 50-52 (find the main idea)","Review the Comprehensive Verb List. Optional: Big Book Test 10 TC"],
+["Watch Reading Session 2 and do its homework","Groups 13-15 Vocab Quiz and Groups 11-15 Pairing Quiz #1","Big Book Test 2 RC, Sec 1 pp. 71-73 and Sec 4 pp. 90-92 (simplify sentences)"],
+["Watch Reading Session 3 and do its homework","Groups 1-15 Pairing Quiz #1","Big Book Test 3 RC, Sec 3 pp. 124-126 and Sec 5 pp. 136-138"],
+["Watch Reading Session 4 (and practice sessions 4B, 4C) and do its homework","Groups 1-15 Pairing Quiz #2","Official Guide easy TC and SE (2nd/3rd ed. pp. 54-55, 4th ed. pp. 38-39)","Big Book Test 4 RC, Sec 1 pp. 151-153 and Sec 4 pp. 170-172 (sentence function)"],
+["Watch Reading Session 5 and do its homework","Groups 16-18 Vocab Quiz","Official Guide medium TC and SE (pp. 60-62, or 44-46 in 4th ed.)","Big Book Test 5 RC, Sec 2 pp. 197-199 and Sec 4 pp. 210-212"],
+["Watch Reading Session 6 and do its homework","Official Guide hard TC and SE (pp. 68-70, or 52-54 in 4th ed.)","Big Book Test 6 RC, Sec 1 pp. 231-233 and Sec 2 pp. 237-239"],
+["Watch Reading Session 7 and do its homework","Groups 16-20 Pairing Quiz #1","Big Book Test 7 RC, Sec 1 pp. 269-271 and Sec 2 pp. 275-277 (rephrase questions)"],
+["Watch Reading Session 8 and Critical Reasoning Session 1","Groups 19-21 Vocab Quiz and Groups 16-20 Pairing Quiz #2","Official Guide Set 2 easy Reading (pp. 56-59 on your contents page; GregMat lists 59-62)"],
+["Watch Reading Session 9 and Critical Reasoning Session 2","Quick Group 22 vocab quiz","Official Guide medium Reading (pp. 63-67, or 44-46 in 4th ed.)"],
+["Watch Reading Session 10 and Critical Reasoning Session 3","Official Guide hard Reading (pp. 71-74, or 55-58 in 4th ed.)"],
+["Optional: Reading Session 11, Critical Reasoning Session 4, Issue essay videos","Groups 22-24 Vocab Quiz","Official Verbal Reasoning easy: Reading pp. 18-21, TC pp. 58-60, SE pp. 80-81"],
+["Optional: Reading Session 12 and Critical Reasoning Session 5","Pairing Quiz Groups 21-25 #1","Official Verbal Reasoning medium: Reading pp. 22-27, TC pp. 61-62, SE pp. 82-84"],
+["Watch Time Management for the shorter GRE. Optional: reading practice sessions","Pairing Quiz Groups 21-25 #2","Official Verbal Reasoning hard: Reading pp. 28-32, TC pp. 63-64, SE pp. 85-86"],
+["Watch Four Keys to a High Verbal Score and Four Keys to a High Quant Score","Official Verbal Reasoning mixed set #1 (pp. 102-110), kept light"]];
+const W={12:"Essay: read the Analyze an Issue chapter in the Official Guide (pp. 13-24), watch GregMat’s Issue essay videos, then write one 30-min essay",14:"Weekly review: redo error-log questions from this week (45 min)",19:"Essay: timed 30-min Issue essay on GregMat Write Essay, then watch feedback",21:"Weekly review: redo error-log questions from this week (45 min)",25:"Essay: watch GregMat’s Issue essay feedback and write one more"};
+const R=(a,b,f)=>Array.from({length:b-a+1},(_,i)=>f(a+i));
+const QU={
+TQM1:['Timed Quant Section 1 Medium, 12 q',21,['Sample #7','#9']],
+TQE2:['Timed Quant Section 2 Easy, 15 q',26,['Sample #2','#3','#4','#5']],
+TQM2:['Timed Quant Section 2 Medium, 15 q',26,['Sample #4','#5']],
+TQH2:['Timed Quant Section 2 Hard, 15 q',26,['Sample #1','#4','#5','#6','#7']],
+TQHB:['Timed Hard Quant Problem Bank, 15 q',26,R(1,18,n=>'#'+n)],
+MINI:['GregMat Mini Exam, 20 q',35,R(2,25,n=>'#'+n)],
+MQD:['Mixed Quant Quizzes by Difficulty',18,[...R(1,6,n=>'Medium '+n),...R(1,7,n=>'Hard '+n),'Easy 1','Easy 2']],
+FOUNDQ:['Quant Fundamentals Quiz',25,['Data Analysis #1','Data Analysis #2','Geometry #1','Geometry #2','Coordinate Geometry #1','Coordinate Geometry #2','Algebra #1','Algebra #2','Arithmetic #2']],
+TICK:['PrepSwift Tickbox Quiz',35,['#13 DA 1','#14 DA 2','#15 DA 3','#12 Geometry 3','#6 Algebra 3']],
+FLASH:['Quant Flashcards Quiz',15,['Groups 1-4','Groups 5-6','Groups 7-8','Groups 9-12','Groups 13-17','Group 10','Group 12']],
+TOPIC:['Topic Quiz, 10 q',15,['Standard Deviation','Mean/Median','Probability','Probability 2','Combinatorics','Normal Distribution','Polygons 2','3D Geometry','Functions','Quadratic Equations','Absolute Value','Sequences and Series','Coordinate Geometry Part 1','Coordinate Geometry Part 2','Factors/Divisors','Prime Numbers','Exponents','Roots','Percents','Factorials','Work/Distance/Rates']],
+BAS:['Quant Basics Quiz',25,['Level 1 #1','Level 1 #2','Level 2 #1','Level 2 #2','Level 3 #1','Level 3 #2']],
+PRG:['Overwhelmed Quant Progress Quiz (bonus)',18,[...R(1,12,n=>'Data Analysis #'+n),...R(1,12,n=>'Geometry #'+n),...R(2,7,n=>'Algebra #'+n),...R(1,6,n=>'Coordinate Geometry #'+n),...R(3,12,n=>'Arithmetic #'+n)]],
+OFFQ:['ETS Official Quant',45,['Official Guide Set 1 Easy pp. 145-149','Set 2 Medium pp. 150-154','Set 3 Hard pp. 155-160','Set 4 Data Interpretation pp. 161-163','Quant practice book Mixed Set 1 pp. 141-150','Mixed Set 2 pp. 173-182','Mixed Set 3 pp. 199-208','Official Guide Practice Test 1 Quant sections pp. 330-344']],
+TV:['Timed Verbal Section',21,['S1 Medium #2','#3','#4','#5','#6','#7','S2 Easy #1']],
+VBD:['Verbal Quizzes by Difficulty',18,['Medium #1','Medium #2','Hard #1','Easy #1']],
+SEQ:['Sentence Equivalence Quiz, about 37 q',25,['Groups 1-5 #2','Groups 11-15 #2','Groups 16-32 #1','Groups 16-32 #2','Groups 26-32 #1','Groups 26-32 #2','Groups 01-32 #1','Groups 01-32 #2']],
+OFFV:['ETS Official Verbal practice book',45,['Mixed Practice Set 2 pp. 126-134','Mixed Practice Set 3 pp. 152-160']],
+VPQ:['Overwhelmed Module Vocab Quiz (bonus)',25,R(1,12,n=>'#'+n)]};
+const REV=[
+['Data Analysis revision','GregMat Data Analysis sessions or PrepSwift DA columns 1-3','Data Analysis pp. 107-118',
+ [['FOUNDQ',['Data Analysis #1','Data Analysis #2']],['TICK',['#13 DA 1','#14 DA 2','#15 DA 3']],['TOPIC',['Standard Deviation','Mean/Median','Probability','Probability 2','Combinatorics','Normal Distribution']],['PRG',R(1,4,n=>'Data Analysis #'+n)]],
+ [['FOUNDQ',['Data Analysis #1','Data Analysis #2']],['TOPIC',['Standard Deviation','Probability','Combinatorics']]]],
+['Geometry revision','GregMat Geometry sessions or PrepSwift Geometry columns 1-3','Geometry pp. 87-93',
+ [['FOUNDQ',['Geometry #1','Geometry #2']],['TICK',['#12 Geometry 3']],['TOPIC',['Polygons 2','3D Geometry']],['PRG',R(1,4,n=>'Geometry #'+n)]],
+ [['FOUNDQ',['Geometry #1','Geometry #2']],['TOPIC',['Polygons 2','3D Geometry']]]],
+['Algebra and Coordinate Geometry revision','GregMat Algebra and Coordinate Geometry sessions or PrepSwift columns','Algebra pp. 67-73',
+ [['FOUNDQ',['Algebra #1','Algebra #2','Coordinate Geometry #1','Coordinate Geometry #2']],['TICK',['#6 Algebra 3']],['TOPIC',['Functions','Quadratic Equations','Absolute Value','Sequences and Series','Coordinate Geometry Part 1','Coordinate Geometry Part 2']],['PRG',['Algebra #2','Algebra #3','Algebra #4','Coordinate Geometry #1','Coordinate Geometry #2','Coordinate Geometry #3']]],
+ [['FOUNDQ',['Algebra #1','Algebra #2','Coordinate Geometry #1']],['TOPIC',['Functions','Quadratic Equations','Coordinate Geometry Part 1']]]],
+['Arithmetic revision','GregMat Arithmetic sessions or PrepSwift Arithmetic columns 1-3','Arithmetic pp. 45-51',
+ [['FOUNDQ',['Arithmetic #2']],['BAS',['Level 1 #1','Level 1 #2']],['TOPIC',['Factors/Divisors','Prime Numbers','Exponents','Roots','Percents','Factorials','Work/Distance/Rates']],['PRG',R(3,6,n=>'Arithmetic #'+n)]],
+ [['FOUNDQ',['Arithmetic #2']],['BAS',['Level 1 #1']],['TOPIC',['Factors/Divisors','Percents','Exponents','Factorials']]]]];
+const HEAD={
+7:['PowerPrep 1 diagnostic',["Take PowerPrep 1: both Quant and both Verbal sections, skip the essay (~90 min)","Review every Quant miss and convert scores with GregMat’s PP1 conversion form (~60 min)","List your strengths and weaknesses. This steers days 8 to 25 (~15 min)"]],
+16:['Full mock 2 (GregMat Full Practice Test)',["Take the GregMat Full Practice Test under exam conditions, skip the essay (~120 min)","Mark every guess and every slow question (~10 min)"]],
+17:['Mock 2 review',["Review the mock section by section and tag each miss by topic and cause (~90 min)","Re-learn the 2 topics that cost the most points (~45 min)"]],
+22:['Full mock 3 (PowerPrep 2)',["Take PowerPrep 2 under exam conditions, with the essay if you can (~150 min)","Mark every guess and every slow question (~10 min)"]],
+23:['Mock 3 review',["Review PowerPrep 2 section by section and tag each miss (~90 min)","Compare with your earlier mocks: which topics improved? (~15 min)","Final fix on your last 2 weak topics (~45 min)"]],
+26:['Light revision',["One timed Quant section: 12 q in 21 min (~25 min)","Skim your formula sheet and error log, nothing new (~30 min)"]],
+27:['Light revision',["Skim your formula sheet and error log for 30 min only (~30 min)","Stop early. Short walk and early dinner"]],
+28:['Rest and logistics',["Skim your formula sheet for 20 min only (~20 min)","Pack ID and confirm test centre or home setup and start time","Sleep early"]]};
+const AD=[5,6,8,9,10,11,12,13,14,15,18,19,20,21,24,25,26,27];
+const SPA=[['MINI',5,25,24],['TQM1',5,12,2],['TQE2',5,15,4],['TQM2',8,20,2],['TQH2',9,25,5],['TQHB',8,25,18],['MQD',5,25,15],['FLASH',5,12,7],['BAS',5,12,4],['PRG',8,25,28],['OFFQ',5,25,8],['TV',8,25,7],['VBD',8,25,4],['SEQ',8,14,2],['SEQ',22,27,6],['OFFV',5,25,2],['VPQ',5,25,12]];
+const SPS=[['MINI',5,25,12],['TQM1',5,12,2],['TQE2',5,15,2],['TQM2',8,20,2],['TQH2',9,25,5],['TQHB',8,25,7],['MQD',5,25,6],['OFFQ',5,25,8],['TV',8,25,3],['VBD',8,25,2],['SEQ',8,14,1],['SEQ',22,27,2],['OFFV',5,25,2]];
+const est=t=>/Watch|Session/.test(t)?60:/Quiz|quiz/.test(t)?25:/Big Book|Official/.test(t)?45:/Optional/.test(t)?30:/Review|List/.test(t)?30:40;
+const mins=ts=>ts.reduce((s,t)=>s+(+((t.t.match(/\(~(\d+) min\)/)||[])[1])||0),0);
+const START=new Date(2026,11,13),KEY='gre28v2';
+const $=s=>document.querySelector(s);
+const h=(t,p={},...c)=>{const e=document.createElement(t);Object.assign(e,p);e.append(...c);return e};
+const GN={q:'Quant revision',v:'Verbal and vocab',o:'Review and other'};
+const ph=i=>'GregMat Week '+(Math.floor(i/7)+1)+' verbal';
+function build(v){
+  const A=v==='A',pools={},tot={},cov={};
+  Object.keys(QU).forEach(k=>{pools[k]=[...QU[k][2]];tot[k]=QU[k][2].length});
+  const days=Array.from({length:28},(_,i)=>({qt:'',tasks:[],n:i+1}));
+  const add=(d,g,t)=>d.tasks.push({id:d.n+'-'+d.tasks.length,g,t,done:false});
+  const lab=(k,it)=>QU[k][0]+': '+it.join(', ')+' (~'+QU[k][1]*it.length+' min)';
+  const take=(d,k,names)=>{const it=names.filter(x=>pools[k].includes(x));it.forEach(x=>pools[k].splice(pools[k].indexOf(x),1));if(it.length)add(d,'q',lab(k,it))};
+  days.forEach((d,i)=>{
+    const n=d.n,mock=[7,16,22].includes(n);
+    if(n<=4){const r=REV[n-1];d.qt=r[0];
+      add(d,'q','Rewatch '+r[1]+' and skim your notes ('+(A?'~90':'~30')+' min)');
+      add(d,'q','Refresh your formula sheet and flashcards for this topic ('+(A?'~30':'~20')+' min)');
+      (A?r[3]:r[4]).forEach(([k,names])=>take(d,k,names));
+      add(d,'q','ETS Official Quant practice book, '+r[2]+', timed ('+(A?'~60':'~30')+' min)');
+    }else if(HEAD[n]){d.qt=HEAD[n][0];HEAD[n][1].forEach(t=>add(d,'q',t))}
+    else d.qt='Mixed practice: GregMat quizzes and ETS';
+    let vi=A?V[i]:V[i].filter(t=>!/^Optional/.test(t));
+    if(!A&&mock)vi=vi.slice(0,1);
+    vi.forEach(t=>add(d,'v',t+' (~'+(A?est(t):Math.round(est(t)*0.7/5)*5)+' min)'));
+  });
+  (A?SPA:SPS).forEach(([k,f,t,c],si)=>{
+    const act=AD.filter(x=>x>=f&&x<=t),n=Math.min(c,pools[k].length),by={};
+    for(let j=0;j<n;j++){const dn=act[(Math.floor((j+.5)*act.length/n)+si)%act.length];(by[dn]=by[dn]||[]).push(pools[k].shift())}
+    Object.keys(by).forEach(dn=>add(days[dn-1],/^(TV|VBD|SEQ|OFFV|VPQ)$/.test(k)?'v':'q',lab(k,by[dn])));
+  });
+  days.forEach(d=>{
+    const n=d.n,mock=[7,16,22].includes(n);
+    if(n<=4||(n>=5&&n<=25&&![17,23].includes(n))){
+      if(n>4&&!mock)add(d,'q','Weak-topic repair: re-learn your 2 lowest-accuracy topics, then 10 questions each ('+(A?'~45':'~30')+' min)');
+      add(d,'q','Formula recall from memory ('+(A?'~15':'~10')+' min)');
+    }
+    if(n<=25)add(d,'q','Error log: cause and rule for every miss, redo yesterday’s misses ('+(A?'~40':'~25')+' min)');
+    if(n!==7&&n<=28){const g=n<7?n:n-1;add(d,'v','Vocab: Group '+g+' flashcards and Vocab Mountain Day '+g+' ('+(A?'~30':'~25')+' min)')}
+    if(n>1)add(d,'v','Vocab: revise earlier groups, not everything at once ('+(A?'~20':'~10')+' min)');
+    if(n<28)add(d,'v','Verbal error log: why was each miss wrong? ('+(A?'~20':'~10')+' min)');
+    if(W[n])add(d,'o',W[n].replace(/\)?$/,'')+' (~'+(A?'40':'35')+' min)');
+  });
+  Object.keys(QU).forEach(k=>cov[k]=[QU[k][0],tot[k],tot[k]-pools[k].length]);
+  return{days,cov};
+}
+const fresh=()=>{const a=build('A'),b=build('S');return{v:'S',days:{A:a.days,S:b.days},cov:{A:a.cov,S:b.cov},exam:'2027-01-10',sel:0}};
+let S;
+try{const r=localStorage.getItem(KEY);S=r?JSON.parse(r):fresh()}catch(e){S=fresh()}
+if(!S||!S.days||!S.days.A||!S.days.S||S.days.A.length!==28)S=fresh();
+const D=()=>S.days[S.v];
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const midnight=()=>{const t=new Date();t.setHours(0,0,0,0);return t};
+const todayIdx=()=>Math.round((midnight()-START)/864e5);
+S.sel=Math.min(27,Math.max(0,todayIdx()));
+const dateOf=i=>{const d=new Date(START);d.setDate(d.getDate()+i);return d};
+const fmt=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const pct=ts=>ts.length?Math.round(100*ts.filter(t=>t.done).length/ts.length):0;
+function render(){
+  const vb=$('#ver');vb.textContent='';[['S','Sam’s plan · about 5 h a day'],['A','Aryan’s plan · about 10 h a day']].forEach(([k,l])=>vb.append(h('button',{className:'vb'+(S.v===k?' on':''),textContent:l,onclick:()=>{S.v=k;save();render()}})));
+  const all=D().flatMap(d=>d.tasks),ti=todayIdx();
+  const left=Math.round((new Date(S.exam+'T00:00:00')-midnight())/864e5);
+  $('#count').textContent=isNaN(left)?'Set exam date':left>1?left+' days left':left===1?'1 day left':left===0?'Exam day':'Exam date passed';
+  $('#all').textContent=pct(all)+'%';$('#bar').style.width=pct(all)+'%';
+  $('#today').textContent=D()[ti]?pct(D()[ti].tasks)+'% done':(ti<0?'Starts 13 Dec':'Plan finished');
+  $('#exam').value=S.exam;
+  const ch=$('#chips');ch.textContent='';
+  D().forEach((d,i)=>{
+    const b=h('button',{className:'chip'+(i===S.sel?' sel':''),onclick:()=>{S.sel=i;render()}},
+      'Day '+(i+1),h('small',{textContent:i===ti?'Today':fmt(dateOf(i))}),h('i',{},h('b',{style:'width:'+pct(d.tasks)+'%'})));
+    ch.appendChild(b);
+  });
+  covView();dayView();
+}
+function covView(){const c=$('#cov');c.textContent='';Object.values(S.cov[S.v]).forEach(([t,tot,u])=>c.append(h('div',{className:u<tot?'part':'',textContent:t+': '+u+' of '+tot+' scheduled'})))}
+function dayView(){
+  const i=S.sel,d=D()[i],box=$('#day');box.textContent='';
+  box.append(h('h2',{textContent:'Day '+(i+1)+' · '+fmt(dateOf(i))}),h('p',{className:'sub',textContent:d.qt+' · '+ph(i)+' · about '+(mins(d.tasks)/60).toFixed(1)+' h planned'}));
+  ['q','v','o'].forEach(g=>{
+    const ts=d.tasks.filter(t=>t.g===g);if(!ts.length)return;
+    const sec=h('section',{className:'g g-'+g},h('h3',{textContent:GN[g]+' ('+ts.filter(t=>t.done).length+'/'+ts.length+')'}));
+    ts.forEach(t=>{
+      const cb=h('input',{type:'checkbox',checked:t.done});cb.setAttribute('aria-label','Done');
+      cb.onchange=()=>{t.done=cb.checked;save();render()};
+      const tx=h('span',{className:'tx'+(t.done?' dn':''),textContent:t.t,contentEditable:'true',spellcheck:false});
+      tx.onblur=()=>{const v=tx.textContent.trim();if(v&&v!==t.t){t.t=v;save()}else tx.textContent=t.t};
+      tx.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();tx.blur()}};
+      const x=h('button',{className:'x',textContent:'×',title:'Delete task'});x.setAttribute('aria-label','Delete task');
+      x.onclick=()=>{d.tasks=d.tasks.filter(k=>k!==t);save();render()};
+      sec.append(h('div',{className:'row'},cb,tx,x));
+    });
+    box.append(sec);
+  });
+  const sel=h('select',{},...['q','v','o'].map(g=>h('option',{value:g,textContent:GN[g]})));
+  sel.setAttribute('aria-label','Task group');
+  const inp=h('input',{type:'text',placeholder:'Add a task to this day'});
+  const add=()=>{const v=inp.value.trim();if(!v)return;d.tasks.push({id:'n'+Date.now(),g:sel.value,t:v,done:false});save();render()};
+  inp.onkeydown=e=>{if(e.key==='Enter')add()};
+  box.append(h('div',{className:'add'},sel,inp,h('button',{textContent:'Add',onclick:add})));
+  const nav=h('div',{className:'nav'});
+  nav.append(h('button',{textContent:'‹ Previous day',disabled:i===0,onclick:()=>{S.sel=i-1;render()}}));
+  if(i<27)nav.append(h('button',{textContent:'Move unfinished tasks to next day',onclick:()=>{
+    const m=d.tasks.filter(t=>!t.done);if(!m.length)return;
+    d.tasks=d.tasks.filter(t=>t.done);D()[i+1].tasks.push(...m);save();render()}}));
+  nav.append(h('button',{textContent:'Next day ›',disabled:i===27,onclick:()=>{S.sel=i+1;render()}}));
+  box.append(nav);
+}
+$('#exam').onchange=e=>{if(e.target.value){S.exam=e.target.value;save();render()}};
+let armed=false;
+$('#reset').onclick=e=>{
+  const b=e.target;
+  if(!armed){armed=true;b.textContent='Click again to erase all progress and edits';setTimeout(()=>{armed=false;b.textContent='Reset plan to default'},4000);return}
+  armed=false;b.textContent='Reset plan to default';const ex=S.exam;S=fresh();S.exam=ex;S.sel=Math.min(27,Math.max(0,todayIdx()));save();render();
+};
+save();render();
+</script>
+</body>
+</html>
